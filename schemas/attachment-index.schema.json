@@ -19,7 +19,7 @@
 			},
 			"additionalProperties": {
 				"type": "string",
-				"pattern": "^(?:0[hx])?[\\da-fA-F]+$",
+				"pattern": "^(?:0[hHxX])?[\\da-fA-F]+$",
 				"minLength": 64,
 				"maxLength": 64
 			}

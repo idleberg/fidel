@@ -27,11 +27,11 @@
 		"prepublishOnly": "pnpm build"
 	},
 	"dependencies": {
-		"@valibot/to-json-schema": "^1.8.0",
+		"@valibot/to-json-schema": "^1.8.1",
 		"commander": "^15.1.0",
 		"kleur": "^4.1.5",
 		"log-symbols": "^7.0.1",
-		"playwright": "^1.65.1",
+		"playwright": "^1.65.2",
 		"playwright-extra": "^4.3.6",
 		"puppeteer-extra-plugin-stealth": "^2.11.2",
 		"rehype-parse": "^9.0.1",
@@ -39,15 +39,15 @@
 		"rehype-stringify": "^10.0.1",
 		"unified": "^11.0.5",
 		"unist-util-visit": "^5.2.0",
-		"valibot": "^1.5.0"
+		"valibot": "^1.6.0"
 	},
 	"devDependencies": {
 		"@types/hast": "^3.0.4",
-		"@types/node": "^26.6.6",
-		"concurrently": "^10.0.7",
-		"oxfmt": "^0.78.0",
-		"oxlint": "^1.93.0",
-		"tsdown": "^0.23.7",
+		"@types/node": "^26.6.11",
+		"concurrently": "^10.1.0",
+		"oxfmt": "^0.81.0",
+		"oxlint": "^1.96.0",
+		"tsdown": "^0.23.8",
 		"typescript": "^7.0.2"
 	},
 	"engines": {

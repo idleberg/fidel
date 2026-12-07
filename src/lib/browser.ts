@@ -22,7 +22,7 @@ export async function createContext(
 		userAgent:
 			'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ' +
 			'AppleWebKit/537.36 (KHTML, like Gecko) ' +
-			'Chrome/149.0.0.0 Safari/537.36',
+			`Chrome/${browser.version().split('.')[0]}.0.0.0 Safari/537.36`,
 		viewport: { width: 1440, height: 900 },
 		locale: 'en-US',
 		timezoneId: 'UTC',
